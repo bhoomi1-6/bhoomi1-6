@@ -26,7 +26,7 @@ This GitHub is where I build in public. Most of what's here is multi-agent syste
 | Event | Project | What it does | Link |
 |:-:|---|---|:-:|
 | UCL Great Agent Hackathon 2025 · 🏆 Most AWS Usage (£500) | **FairQuote** | Car insurance underwriting in minutes, not days. A Strands orchestrator coordinates intake, pricing and policy agents, with RAG over a Bedrock Knowledge Base, AgentCore Memory, Lambda for DVLA vehicle checks and Landing AI for document OCR. | [Code](https://github.com/bhoomi1-6/FairQuote) |
-| TODO: event, Oct 2026 | **Delta-T** | Asks "will your day actually work?". A Monte Carlo simulation plays your day out thousands of times with delays, rain and overruns, a Gemini repair agent proposes a better plan, and the same simulation checks the fix really lowers risk. Backed by a pytest suite. | [Code](https://github.com/bhoomi1-6/delta-t) |
+| OxHack 2026 | **Delta-T** | Asks "will your day actually work?". A Monte Carlo simulation plays your day out thousands of times with delays, rain and overruns, a Gemini repair agent proposes a better plan, and the same simulation checks the fix really lowers risk. Backed by a pytest suite. | [Code](https://github.com/bhoomi1-6/delta-t) |
 | Warwick WHACK 2025 | **Ctrl+Plan** | AI timetable for students that rebalances coursework, exams and social plans on a live calendar (Next.js, Supabase, Gemini). | [Code](https://github.com/MintyYami/adaptive-timetable-personaliser) |
 | Kodikon 2.0 (2023) | **We Need Sleep** | Augmented-reality retail advertising app and website. | [Code](https://github.com/Aavish-Gilbert-J/25_we-need-sleep) |
 
@@ -36,11 +36,9 @@ This GitHub is where I build in public. Most of what's here is multi-agent syste
 
 | Project | What it does | Link |
 |---|---|:-:|
-| **Ledger-Reconcile** *(in progress)* | Reconciles Stripe settlements against an internal order ledger, catching dropped webhooks, duplicate entries and status drift, with evals on the matching. | TODO: make public |
 | **BasketWise** | AI shopping decision assistant across Tesco, Sainsbury's and Aldi. Claude Haiku on Bedrock with rule-based fallbacks, and allergen safety re-checked server-side on every recommendation. Built for the algo1 product engineer case study. | [Code](https://github.com/bhoomi1-6/basket-wise) |
 | **Liquida vault fee change** | Investigates and safely tests a performance-fee change on a Morpho Vaults V2 deployment, entirely on local Foundry forks, with tests and CI. | [Code](https://github.com/bhoomi1-6/liquida-task) |
 | **Expense Tracker** | MERN app for tracking income and expenses. | [Code](https://github.com/bhoomi1-6/Expense-Tracker) |
-| **Family Tree** | Family tree app with an AI chatbot and voice assistant for natural-language questions about relationships. | TODO: link or remove |
 
 ---
 
@@ -54,7 +52,6 @@ This GitHub is where I build in public. Most of what's here is multi-agent syste
 
 | Project | What it does | Link |
 |---|---|:-:|
-| **Deepfake detection pipeline** · 📄 ICMIP 2025 · 🥈 ISB Hackathon | Pre-call iris and facial-hue checks plus on-call monitoring for Google Meet (MobileNetV2, ResNeXt50-LSTM). | TODO: link |
 | **Hospital Management System** | Flask and MySQL app for appointments, beds, prescriptions and billing (DBMS course). | [Code](https://github.com/bhoomi1-6/Hospital-Management-System) |
 
 **Stack so far:** Python · TypeScript · JavaScript · Solidity · Claude · AWS Bedrock · AgentCore · Strands Agents · LangGraph · RAG · Lambda · EC2 · FastAPI · Next.js · React · Supabase · Docker · Kubernetes · Foundry · pytest · Monte Carlo simulation
